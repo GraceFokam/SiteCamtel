@@ -1,0 +1,1604 @@
+:root {
+    --camtel-blue: #11347a;    /* Bleu officiel foncé de Camtel (Corrigé) */
+    --camtel-yellow: #269fe6;  /* Bleu ciel d'accentuation de votre charte */
+    --dark-text: #222222;
+    --light-bg: #f4f7f6;
+    --white: #040404;
+   
+}
+
+/* Réinitialisation générale */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: var(--dark-text);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+/* EN-TÊTE STYLE */
+.main-header {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+    position: relative;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 10px 20px 0 20px;
+}
+
+/* Ligne supérieure */
+.header-top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f1f5f9; /* Séparation discrète */
+}
+
+.logo-img {
+    height: 100px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Barre de recherche arrondie */
+.header-search-box {
+    position: relative;
+    width: 45%;
+}
+
+.header-search-box input {
+    width: 100%;
+    padding: 12px 20px 12px 45px;
+    border-radius: 30px;
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    font-size: 14px;
+    outline: none;
+    color: #334155;
+}
+
+.search-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* Actions de droite */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-live-chat {
+    background-color: #00a8ff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 13.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-agencies {
+    background-color: #ffffff;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang-selector {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    padding-left: 5px;
+}
+
+/* Ligne inférieure : Menu de navigation */
+.header-nav-row {
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 14.5px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-item i {
+    font-size: 10px;
+    color: #00a8ff;
+}
+
+/* Onglet Accueil Actif */
+.nav-item.active a {
+    color: #00a8ff;
+    background-color: #e6f6ff;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+/* --- Bannière Accueil (Hero Section) --- */
+.hero {
+     background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 100vh ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    max-width: 100%;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: -1;
+}
+
+.hero-content {
+     background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transition: background-image 1.5s ease-in-out;
+    height: 100vh;
+    width: 1000vh;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}
+
+.action{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+.logo img {
+    height: 100px;
+    width: auto;
+    display: block;
+    padding: 0px;
+}
+
+#btn-decouvrir {
+    background-color: var(--camtel-yellow);
+    color: var(--dark-text);
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+#btn-decouvrir:hover {
+    background-color: var(--white);
+    transform: scale(1.05);
+}
+
+/* --- SECTION À PROPOS DE NOUS --- */
+.about-section {
+    padding: 100px 50px;
+    width: 100%;
+    height: 100%;
+
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px; /* Espace entre les deux colonnes */
+}
+
+/* --- Colonne Gauche --- */
+.about-content {
+    flex: 1;
+}
+
+.about-title {
+    color: #0b2240; /* Bleu très foncé */
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.about-text {
+    color: #596577; /* Gris ardoise textuel */
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Grille 2x2 pour les cartes statistiques */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: #e8edf3; /* Gris très clair discret */
+    padding: 20px 30px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease;
+    
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.stat-number {
+    color: #00a8ff; /* Bleu Camtel brillant */
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* --- Colonne Droite (Image + Badge) --- */
+.about-image-wrapper {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: flex-end; /* Aligne le bloc à droite */
+    padding-bottom: 40px; /* Espace pour laisser dépasser le badge */
+}
+
+.main-image-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08); /* Ombre douce de ta capture */
+    border-top: 8px solid #00a8ff; /* Ligne bleue sur le dessus du bloc */
+    max-width: 480px;
+    width: 100%;
+}
+
+.about-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Badge Bleu superposé (De confiance par 5M+) */
+.trust-badge {
+    position: absolute;
+    bottom: 0;
+    left: 40px; /* Positionnement précis pour le chevauchement */
+    background-color: #00a8ff;
+    color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 168, 255, 0.25);
+    display: flex;
+    flex-direction: column;
+    width: 180px;
+    z-index: 2;
+}
+
+.badge-title {
+    font-size: 12px;
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+.badge-number {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 4px 0;
+}
+
+.badge-label {
+    font-size: 11px;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+
+/* --- SECTION NOS SERVICES --- */
+.services-section {
+    background-color: #ebe4e4;
+    padding: 60px 20px 80px 20px;
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    
+}
+
+
+.services-container {
+    grid-template-columns: repeat(auto-fit,minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 70px;
+
+}
+
+/* Titre et sous-titre de la section */
+.services-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-main-title {
+    color: #00a8ff; /* Le bleu ciel caractéristique de Camtel */
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.services-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Grille alignant les 4 cartes sur une seule ligne sur PC */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px; /* Espace entre les cartes */
+}
+
+/* Style de la carte individuelle */
+.service-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); /* Ombre douce */
+    border: 1px solid #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Zone supérieure de la carte (Image ou dégradé) */
+.card-image-wrapper {
+    position: relative;
+    height: 180px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Dégradé spécifique pour la carte Mobile "blue" */
+.bg-blue-gradient {
+    background: linear-gradient(135deg, #0046c7 0%, #001f66 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.service-logo-text {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    position: relative;
+}
+
+.badge-mobile {
+    position: absolute;
+    top: 5px;
+    right: -35px;
+    background-color: rgba(255, 255, 255, 0.2);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Petite icône flottante en haut à droite avec effet flouté */
+.floating-icon-box {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(5px); /* Effet flou translucide moderne */
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* Zone de contenu inférieure */
+.card-content {
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Aligne le bouton en bas de façon égale */
+}
+
+.card-content h3 {
+    color: #0b2240;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1; /* Pousse le lien vers le bas */
+}
+
+/* Lien "En savoir plus" */
+.btn-more {
+    color: #00a8ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s ease;
+}
+
+.btn-more i {
+    font-size: 11px;
+}
+
+.btn-more:hover {
+    color: #008cd4;
+    gap: 10px; /* Petit effet au survol */
+}
+
+/* --- SECTION PATRIMOINE INFRASTRUCTUREL --- */
+.infra-section {
+    width: 100%;
+    background-color: #f8fafc; /* Gris ultra-clair en fond pour détacher les cartes blanches */
+    padding: 90px 0;
+    box-sizing: border-box;
+}
+
+.infra-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* En-tête de la section */
+.infra-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.infra-main-title {
+    color: #00a8ff; /* Bleu ciel emblématique */
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.infra-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Organisation de la grille à 4 colonnes */
+.infra-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Style uniforme des cartes */
+.infra-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.015); /* Ombre douce et diffuse */
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+.infra-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Aligne verticalement la quatrième carte qui n'a pas de statistiques */
+.infra-card.align-center-y {
+    justify-content: center;
+}
+
+/* Zone d'icône vectorielle bleue */
+.infra-icon-box {
+    color: #00a8ff;
+    font-size: 42px;
+    margin-bottom: 25px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Titre interne de chaque carte */
+.infra-card h3 {
+    color: #0b2240;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 15px 0;
+    max-width: 220px;
+}
+
+/* Style des gros chiffres statistiques bleus */
+.infra-stat-value {
+    color: #00a8ff;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Ajustement spécifique pour "Jusqu'à 250 GB" pour éviter les chevauchements */
+.infra-stat-value.text-xl {
+    font-size: 26px;
+    line-height: 1.2;
+    max-width: 180px;
+}
+
+/* Texte de description en bas de carte */
+.infra-card p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* En-tête de la section */
+.infra-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.infra-main-title {
+    color: #00a8ff; /* Bleu ciel emblématique */
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.infra-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Organisation de la grille à 4 colonnes */
+.infra-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Style uniforme des cartes */
+.infra-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.015); /* Ombre douce et diffuse */
+    border: 1px solid rgba(226, 232, 240, 0.5);
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+/* Aligne verticalement la quatrième carte qui n'a pas de statistiques */
+.infra-card.align-center-y {
+    justify-content: center;
+}
+
+/* Zone d'icône vectorielle bleue */
+.infra-icon-box {
+    color: #00a8ff;
+    font-size: 42px;
+    margin-bottom: 25px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Titre interne de chaque carte */
+.infra-card h3 {
+    color: #0b2240;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 15px 0;
+    max-width: 220px;
+}
+
+/* Style des gros chiffres statistiques bleus */
+.infra-stat-value {
+    color: #00a8ff;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Ajustement spécifique pour "Jusqu'à 250 GB" pour éviter les chevauchements */
+.infra-stat-value.text-xl {
+    font-size: 26px;
+    line-height: 1.2;
+    max-width: 180px;
+}
+
+/* Texte de description en bas de carte */
+.infra-card p {
+    color: #64748b;
+    font-size: 13.5px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- SECTION PRODUITS ET OFFRES --- */
+.offers-section {
+    width: 100%;
+    background-color: #f5eded;
+    padding: 80px 0;
+    overflow: hidden; /* Évite les secousses horizontales pendant l'animation */
+}
+
+.offers-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.offers-main-title {
+    color: #0b2240;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Grilles des lignes inclinées ou juxtaposées */
+.offers-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 70px; /* Ajuste selon ton design de découpe */
+    margin-bottom: 30px;
+    align-items: stretch;
+}
+
+.offer-block {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    height: 100%;
+    padding: 40px 70px;
+    box-sizing: border-box;
+}
+
+.block-blue-light {
+    background-color: #00a8ff;
+    color: white;
+}
+
+.block-image-bg {
+    padding: 0;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+}
+
+.row-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenu textuel */
+.offer-text-content h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.offer-text-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    max-width: 450px;
+}
+
+.btn-offer-white {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #222;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.badge-mobile-tag {
+    position: absolute;
+    top: 15px;
+    right: -20px;
+    background-color: #ffffff;
+    color: #0046c7;
+    font-size: 14px;
+    padding: 2px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+/* 1. État de base invisible pour tous les éléments à révéler */
+.scroll-reveal {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1); /* Animation fluide */
+    will-change: transform, opacity;
+}
+
+/* 2. Directions initiales */
+.fade-in-left {
+    transform: translateX(-60px); /* Arrive de la gauche */
+}
+
+.fade-in-right {
+    transform: translateX(60px); /* Arrive de la droite */
+}
+
+/* 3. L'état déclenché par le JavaScript quand l'élément est visible */
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateX(0) translateY(0);
+}
+
+.manage-services-section {
+    /* 1. Prend 100% de la largeur du navigateur */
+    width: 100%; 
+    
+    /* 2. Applique ta couleur ici (mettons un gris très clair ou blanc pur) */
+    background-color: #ffffff; 
+    
+    /* 3. Donne de l'espace en haut et en bas sans toucher aux côtés */
+    padding: 80px 0; 
+}
+
+.manage-container {
+    /* Garde le contenu fenestré et centré proprement sur PC */
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px; /* Sécurité pour les petits écrans */
+}
+
+/* --- Reste du style des cartes --- */
+.manage-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.manage-main-title {
+    color: #0b2240;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.manage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.manage-card {
+    background-color: #f2ecec;
+    border-radius: 12px;
+    padding: 50px 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(241, 245, 249, 0.9);
+}
+
+.manage-card:hover {
+    background-color: #8aacf0;
+    cursor: pointer;
+}
+
+.manage-icon {
+    color: #00a8ff;
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+ 
+.manage-icon:hover{
+   color: white;
+}
+
+/* --- SECTION DERNIÈRES ACTUALITÉS --- */
+.news-section {
+    width: 100%;
+    background-color: #f8fafc; /* Fond gris ultra-clair pour détacher la carte */
+    padding: 60px 0 90px 0;
+    box-sizing: border-box;
+}
+
+.news-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+
+.news-container-l {
+    margin: 0 auto;
+    max-width: 1250px;
+    padding: 0 20px;
+    box-sizing: content-box;
+    grid-column: span 3;
+}
+
+/* Titre principal centré */
+.news-main-title {
+    color: #000000;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* Conteneur de la grande carte */
+.news-card {
+    background-color: #ffffff;
+    border-radius: 16px; /* Coins bien arrondis sur l'ensemble de la carte */
+    overflow: hidden; /* Empêche l'image de dépasser des arrondis */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); /* Ombre douce et diffuse */
+    border: 1px solid #e2e8f0;
+    max-width: 1050px; /* Taille maximale centrée pour correspondre à l'image */
+    margin: 0 auto;
+    display: grid;
+    margin-bottom: 30px
+}
+
+.news-card:hover {
+    cursor: pointer;
+    transform: scale(1.02);
+    transition: all 0.6s ease-in;
+}
+
+.news-card-l {
+    background-color: #ffffff;
+    border-radius: 16px; /* Coins bien arrondis sur l'ensemble de la carte */
+    overflow: hidden; /* Empêche l'image de dépasser des arrondis */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04); /* Ombre douce et diffuse */
+    border: 1px solid #e2e8f0;
+    max-width: 1050px; /* Taille maximale centrée pour correspondre à l'image */
+    margin: 0 auto;
+}
+
+
+/* Gestion de l'image et du badge superposé */
+.news-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 480px; /* Limite la hauteur sur les grands écrans */
+    overflow: hidden;
+}
+
+.news-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: flex;
+}
+
+/* Badge bleu ciel "En vedette" */
+.badge-featured {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #00a8ff; /* Bleu officiel d'accentuation */
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 20px; /* Forme pilule parfaite */
+    z-index: 2;
+    box-shadow: 0 2px 8px rgba(0, 168, 255, 0.3);
+}
+
+/* Zone textuelle sous l'image */
+.news-content {
+    padding: 35px 40px; /* Larges espacements internes */
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espace régulier entre les lignes de texte */
+}
+
+/* Ligne de la date */
+.news-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8; /* Couleur grise pour les métadonnées */
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.news-date i {
+    font-size: 15px;
+}
+
+/* Titre de l'article */
+.news-title {
+    color: #0b2240; /* Bleu très foncé pour le contraste textuel */
+    font-size: 22px;
+    font-weight: 700;
+    margin: 5px 0;
+    letter-spacing: -0.3px;
+}
+
+/* Paragraphe de description */
+.news-description {
+    color: #64748b; /* Gris de lecture confortable */
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 10px 0;
+}
+
+/* Lien "En savoir plus ->" */
+.btn-news-more {
+    color: #00a8ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    transition: gap 0.2s ease;
+}
+
+.btn-news-more:hover {
+    gap: 12px; /* Léger décalage dynamique de la flèche au survol */
+    color: #008cd4;
+}
+
+/* --- RESPONSIVE : ADAPTATION SMARTPHONE --- */
+@media (max-width: 640px) {
+    .news-main-title {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    
+    .news-content {
+        padding: 20px; /* Réduction des espaces intérieurs sur mobile */
+    }
+    
+    .news-title {
+        font-size: 18px;
+    }
+    
+    .news-description {
+        font-size: 14px;
+    }
+}
+
+/* --- SECTION NOUS JOINDRE --- */
+.contact-section {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 40px 0 80px 0;
+    box-sizing: border-box;
+}
+
+/* Bouton supérieur "Voir toutes les actualités" */
+.contact-top-action {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    display: flex;
+}
+
+.btn-all-news {
+    background-color: #00a8ff;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 168, 255, 0.2);
+    transition: background-color 0.2s ease;
+}
+
+.btn-all-news:hover {
+    background-color: #008cd4;
+}
+
+/* Conteneur principal */
+.contact-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.contact-main-title {
+    color: #000000;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Grille 2 colonnes */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* --- Colonne de gauche : Textes --- */
+.contact-info-col h3 {
+    color: #0b2240;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-description {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* Liste des coordonnées */
+.contact-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+/* Icônes de couleur bleu ciel */
+.contact-icon {
+    color: #00a8ff;
+    font-size: 18px;
+    margin-top: 3px;
+    width: 20px;
+    text-align: center;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.contact-text strong {
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.contact-text span {
+    color: #64748b;
+}
+
+/* --- Colonne de droite : Carte --- */
+.contact-map-col {
+    width: 100%;
+}
+
+.map-wrapper {
+    position: relative;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.map-img {
+    width: 100%;
+    height: auto;
+    min-height: 380px;
+    display: block;
+    object-fit: cover;
+}
+
+/* Bulle d'information sur la carte */
+.map-info-popup {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    background-color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border: 1px solid #e2e8f0;
+    max-width: 260px;
+}
+
+.map-info-popup h4 {
+    color: #00a8ff;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.map-info-popup p {
+    color: #334155;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* --- RESPONSIVE : MODE TABLETTE / SMARTPHONE --- */
+@media (max-width: 968px) {
+    .contact-grid {
+        grid-template-columns: 1fr; /* Bascule sur une seule colonne */
+        gap: 40px;
+    }
+
+    .map-info-popup {
+        position: relative;
+        top: 0;
+        right: 0;
+        transform: none;
+        margin: 15px;
+    }
+}
+
+/* --- BOUTON ITINÉRAIRE (FIN SECTION PRÉCÉDENTE) --- */
+.itinerary-action-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    margin-bottom: 60px;
+    row-gap: 24px;
+}
+
+.btn-itinerary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #00a8ff; /* Bleu officiel d'accentuation */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 12px rgba(0, 168, 255, 0.15);
+}
+
+/* --- SECTION PARTENAIRES --- */
+.partners-section {
+    width: 100%;
+    background-color: #f8fafc; /* Gris ultra-clair en fond pour détacher les cartes blanches */
+    padding: 80px 0 100px 0;
+    box-sizing: border-box;
+}
+
+.partners-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* En-tête */
+.partners-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.partners-main-title {
+    color: #000000;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.partners-subtitle {
+    color: #64748b;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Grille sur PC : 6 colonnes */
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+/* Style des cartes contenant les logos */
+.partner-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 20px 15px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.015); /* Ombre ultra-douce */
+    border: 1px solid rgba(226, 232, 240, 0.6);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.partner-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Ajustement des images de logos */
+.partner-logo {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    filter: grayscale(0%); /* Laisse les logos en couleur comme sur l'image */
+}
+
+/* --- RESPONSIVE ADAPTATION --- */
+@media (max-width: 1024px) {
+    .partners-grid {
+        grid-template-columns: repeat(4, 1fr); /* 4 colonnes sur tablette */
+    }
+}
+
+@media (max-width: 768px) {
+    .partners-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 colonnes sur petite tablette */
+    }
+    .partners-main-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .partners-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 colonnes sur smartphone */
+        gap: 15px;
+    }
+}
+
+/* --- SECTION APPEL À L'ACTION (CTA) --- */
+.cta-section {
+    width: 100%;
+    background-color: #00a8ff; /* Bleu ciel identique à l'image */
+    padding: 60px 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.cta-container h2 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Enlève la ligne sous le h2 spécifique pour cette section */
+.cta-container h2::after {
+    display: none;
+}
+
+.btn-cta-contact {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #00a8ff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta-contact:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* --- PIED DE PAGE INTERMÉDIAIRE (FOOTER) --- */
+.main-footer {
+    width: 100%;
+    background-color: #007bbd; /* Bleu sombre de fond du footer Camtel */
+    color: #ffffff;
+    padding: 50px 0 0 0;
+    box-sizing: border-box;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Alignement du logo supérieur */
+.footer-logo-row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.footer-brand-logo {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Grille à 4 colonnes */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-col h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding-bottom: 8px;
+}
+
+/* Petite ligne discrète sous les titres du footer */
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 35px;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.contact-subtext {
+    margin-bottom: 12px !important;
+}
+
+/* Style des liens rapides */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-links i {
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    padding-left: 5px;
+}
+
+/* Coordonnées */
+.footer-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+/* Icônes de réseaux sociaux rondes */
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social-icon {
+    width: 38px;
+    height: 38px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: scale(1.05);
+}
+
+
+/* --- BARRE DE COPYRIGHT TOUT EN BAS --- */
+.footer-bottom-bar {
+    width: 100%;
+    background-color: #040d1a; /* Fond noir ultra-foncé */
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom-bar p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0;
+}
+
+.footer-bottom-bar a {
+    color: #00a8ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-bottom-bar a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- ADAPTATION RESPONSIVE --- */
+@media (max-width: 968px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr); /* Passe à 2 colonnes sur tablette */
+        gap: 30px;
+    }
+}
+
+@media (max-width: 580px) {
+    .footer-grid {
+        grid-template-columns: 1fr; /* 1 seule colonne sur mobile */
+    }
+    .cta-container h2 {
+        font-size: 24px;
+    }
+}
